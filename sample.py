@@ -1,0 +1,10 @@
+import pandas as pd
+data = pd.read_csv("IPL2025Batters.csv")
+# print(data.head())
+# print(data.shape)
+# print(data.describe())
+# print(data.columns)
+# data.groupby("Team").mean()
+# print(data[data["Runs"] > 600])
+print(data[data["Team"] == "CSK"])
+print(data.groupby("Team")["Runs"].mean())
